@@ -79,7 +79,7 @@
 <header>
   <h1>Política de Privacidad</h1>
   <p class="subtitle">Hipómetro Áureo — Solera Bravo App</p>
-  <p class="date">Última actualización: junio de 2026</p>
+  <p class="date">Última actualización: diciembre de 2026</p>
 </header>
 
 <p>La presente Política de Privacidad regula el tratamiento de los datos personales recogidos a través de la aplicación móvil <strong>Hipómetro Áureo</strong> (en adelante, «la App»), disponible en App Store y Google Play, cuyo responsable es <strong>Ignacio Bravo García</strong>.</p>
@@ -95,22 +95,26 @@
 <ul>
   <li>Nombre de usuario</li>
   <li>Dirección de correo electrónico</li>
-  <li>Contraseña (almacenada de forma cifrada mediante Firebase Authentication)</li>
-  <li>Foto de perfil (opcional)</li>
+  <li>Contraseña (almacenada de forma cifrada mediante Firebase Authentication), solo si te registras con correo y contraseña</li>
 </ul>
-<h3>2.2 Datos de uso</h3>
+<h3>2.2 Inicio de sesión con Apple o Google</h3>
+<p>Puedes iniciar sesión con tu cuenta de Apple («Iniciar sesión con Apple») o de Google. En ese caso, la App recibe de Apple o Google únicamente tu nombre y tu dirección de correo electrónico, que se usan para crear tu cuenta. No recibimos tu contraseña de Apple ni de Google.</p>
+<p>Si al iniciar sesión con Apple eliges «Ocultar mi correo electrónico», Apple nos proporciona una dirección de reenvío privada y aleatoria (terminada en @privaterelay.appleid.com) en lugar de tu correo real. Esa es la única dirección que guardamos.</p>
+<h3>2.3 Datos de uso</h3>
 <ul>
-  <li>Análisis realizados y resultados obtenidos (imágenes y datos de análisis morfológico de caballos)</li>
+  <li>Análisis realizados y resultados obtenidos (imágenes y datos de análisis morfológico de caballos), junto con las notas que añadas</li>
   <li>Historial de análisis guardados</li>
   <li>Estado de suscripción (plan gratuito o premium)</li>
 </ul>
-<h3>2.3 Datos de dispositivo</h3>
+<h3>2.4 Datos de dispositivo</h3>
 <ul>
   <li>Identificadores de dispositivo necesarios para el funcionamiento de Firebase y RevenueCat</li>
   <li>Sistema operativo y versión de la App</li>
 </ul>
-<h3>2.4 Datos de pago</h3>
+<h3>2.5 Datos de pago</h3>
 <p>Los datos de pago (tarjeta de crédito, información bancaria) son gestionados exclusivamente por Apple App Store o Google Play Store y por RevenueCat. En ningún caso la App accede ni almacena datos de pago.</p>
+<h3>2.6 Lo que no recogemos</h3>
+<p>La App no utiliza herramientas de analítica ni de seguimiento (como Firebase Analytics o Crashlytics), no muestra publicidad, no usa el identificador publicitario del dispositivo y no envía notificaciones.</p>
 
 <h2>3. Finalidad del tratamiento</h2>
 <p>Los datos recogidos se utilizan exclusivamente para:</p>
@@ -119,30 +123,34 @@
   <li>Prestarte el servicio de análisis morfológico de caballos</li>
   <li>Gestionar tu suscripción y el acceso a las funciones premium</li>
   <li>Almacenar tu historial de análisis en la nube para que puedas acceder desde cualquier dispositivo</li>
-  <li>Enviarte comunicaciones relacionadas con el servicio (cambios en la App, avisos de seguridad)</li>
-  <li>Mejorar la App mediante el análisis agregado y anónimo del uso</li>
 </ul>
 
 <h2>4. Base legal del tratamiento</h2>
 <ul>
   <li><strong>Ejecución del contrato:</strong> el tratamiento es necesario para prestarte el servicio que has solicitado al crear una cuenta y utilizar la App.</li>
-  <li><strong>Interés legítimo:</strong> para el mantenimiento de la seguridad y la mejora del servicio.</li>
-  <li><strong>Consentimiento:</strong> para el envío de comunicaciones no relacionadas directamente con el servicio contratado.</li>
+  <li><strong>Interés legítimo:</strong> para el mantenimiento de la seguridad del servicio.</li>
 </ul>
 
 <h2>5. Conservación de los datos</h2>
-<p>Tus datos se conservarán mientras mantengas una cuenta activa en la App. Si eliminas tu cuenta, tus datos personales serán eliminados en un plazo máximo de 30 días, salvo que la ley exija su conservación por un período mayor.</p>
-<p>Los análisis guardados se eliminan junto con la cuenta, salvo que hayas exportado previamente una copia.</p>
+<p>Tus datos se conservarán mientras mantengas una cuenta activa en la App.</p>
+<h3>5.1 Eliminar tu cuenta</h3>
+<p>Puedes eliminar tu cuenta en cualquier momento desde la App, en <strong>Perfil → Eliminar cuenta</strong>. Al hacerlo se borran tu cuenta de usuario, tus datos de perfil, tus análisis y todas sus fotos almacenadas en Firebase Storage. Si iniciaste sesión con Apple, también se revoca el acceso de la App a tu cuenta de Apple. También puedes solicitar la eliminación escribiéndonos al correo de contacto; en ese caso la atenderemos en un plazo máximo de 30 días, salvo que la ley exija conservar algún dato durante más tiempo.</p>
+<p>Las copias de los análisis que la App guardó en la galería de tu dispositivo no se borran al eliminar la cuenta, porque están en tu teléfono y bajo tu control; puedes eliminarlas desde la propia galería.</p>
+<div class="highlight">
+  <p><strong>Importante:</strong> eliminar la cuenta <strong>no cancela tu suscripción</strong>. Las suscripciones las gestiona Apple o Google: para dejar de pagar, cancélala en los Ajustes de tu cuenta del App Store (iPhone) o en Google Play → Pagos y suscripciones → Suscripciones (Android).</p>
+</div>
 
 <h2>6. Compartición de datos con terceros</h2>
 <p>Los datos se comparten únicamente con los siguientes proveedores de servicios, en la medida estrictamente necesaria para el funcionamiento de la App:</p>
 <h3>6.1 Google Firebase (Google LLC)</h3>
-<p>Utilizado para autenticación de usuarios (Firebase Authentication) y almacenamiento de datos (Cloud Firestore y Firebase Storage). Datos transferidos a servidores de Google en la Unión Europea o fuera de ella con las garantías adecuadas (Cláusulas Contractuales Estándar).<br>
+<p>Utilizado para autenticación de usuarios (Firebase Authentication, incluido el inicio de sesión con Google) y almacenamiento de datos (Cloud Firestore para los datos de cuenta y de los análisis, y Firebase Storage para las fotos de los análisis). Datos transferidos a servidores de Google en la Unión Europea o fuera de ella con las garantías adecuadas (Cláusulas Contractuales Estándar).<br>
 Política de privacidad: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
 <h3>6.2 RevenueCat (RevenueCat, Inc.)</h3>
-<p>Utilizado para la gestión de suscripciones y compras integradas. RevenueCat recibe identificadores de usuario y estado de suscripción. No recibe datos de pago.<br>
+<p>Utilizado para la gestión de suscripciones y compras integradas. RevenueCat recibe un identificador interno de usuario (no tu nombre ni tu correo) y el estado de tu suscripción. No recibe datos de pago.<br>
 Política de privacidad: <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a></p>
-<h3>6.3 Apple App Store / Google Play Store</h3>
+<h3>6.3 Apple y Google (inicio de sesión)</h3>
+<p>Si eliges «Iniciar sesión con Apple» o con Google, Apple o Google verifican tu identidad y nos facilitan los datos descritos en el apartado 2.2, conforme a sus propias políticas de privacidad.</p>
+<h3>6.4 Apple App Store / Google Play Store</h3>
 <p>Gestionan las transacciones de pago de suscripciones. Sus políticas de privacidad propias regulan el tratamiento de los datos de pago.</p>
 <p>No vendemos, alquilamos ni cedemos tus datos a terceros con fines publicitarios o comerciales.</p>
 
@@ -176,11 +184,11 @@ Política de privacidad: <a href="https://www.revenuecat.com/privacy" target="_b
 <p>Si tenemos conocimiento de que hemos recogido datos de un menor de 16 años sin el consentimiento correspondiente, eliminaremos dichos datos a la mayor brevedad.</p>
 
 <h2>11. Cámara y galería de fotos</h2>
-<p>La App solicita acceso a la cámara y a la galería de fotos del dispositivo con el único fin de permitirte fotografiar o seleccionar imágenes de caballos para realizar los análisis morfológicos. Las imágenes se procesan y/o se almacenan en tu cuenta en Firebase Storage.</p>
+<p>La App solicita acceso a la cámara y a la galería de fotos del dispositivo con el único fin de permitirte fotografiar o seleccionar imágenes de caballos para realizar los análisis morfológicos. Al guardar un análisis, su imagen se almacena en tu cuenta en Firebase Storage (para que puedas consultarla desde la App) y, además, se guarda una copia en la galería de fotos de tu dispositivo. Para esto último la App solicita permiso para añadir fotos a la galería.</p>
 <p>Las imágenes no se utilizan para ningún otro fin, no se comparten con terceros (salvo los proveedores indicados en el punto 6) y no se utilizan para entrenar modelos de inteligencia artificial.</p>
 
 <h2>12. Cambios en esta Política de Privacidad</h2>
-<p>Podemos actualizar esta Política de Privacidad ocasionalmente. Cuando realicemos cambios significativos, te lo notificaremos mediante un aviso en la App o por correo electrónico. La fecha de la última actualización siempre estará indicada al inicio de este documento.</p>
+<p>Podemos actualizar esta Política de Privacidad ocasionalmente. Publicaremos la versión actualizada en esta misma página. La fecha de la última actualización siempre estará indicada al inicio de este documento.</p>
 
 <h2>13. Contacto</h2>
 <div class="highlight">
